@@ -1,0 +1,30 @@
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 674:Plugin executed on: 'win32'
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 675:Plugin executed with python version: '3.11.5 (main, Oct 29 2026, 05:20:44) [MSC v.1951 64 bit (AMD64)]'
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 676:KiCad build version: 10.0.8
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 677:Plugin version: 5.0.0
+
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 678:Frame repr: <wx._core.Frame object at 0x000001EA6FDDD630>
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+12-20 10:16:49 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 717:Reference footprint='H1'
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 94:By Sheet GUI initialized
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 103:Ref fp:Footprint(ref='H1', fp=<pcbnew.FOOTPRINT; proxy of <Swig Object of type 'FOOTPRINT *' at 0x000001EA76E49860> >, fp_id='3DBA1001-4842-4841-8255-58449D919403', sheet_id=['/SCHEMA_PRINCIPAL/'], filename=['SCHEMA_PRINCIPAL.kicad_sch'])
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 104:Levels:['SCHEMA_PRINCIPAL.kicad_sch']
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 106:Selecting: 1
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 110:Should invoke level_changed()
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 288:Level_changed() invoked
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 291:self.ref_fp.sheet_id[index] = '/SCHEMA_PRINCIPAL/'
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 292:self.ref_fp.sheet_id = ['/SCHEMA_PRINCIPAL/']
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.place_footprints 284:constructing a list of sheets suitable for replication on level:'/SCHEMA_PRINCIPAL/', file:'SCHEMA_PRINCIPAL.kicad_sch'
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.place_footprints 308:suitable sheets are:[]
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 306:self.list_sheetsChoices: []
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/SCHEMA_PRINCIPAL/']
+12-20 10:16:51 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 314:self.ref_list: []
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 195:Saving config sheet
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 207:Preparing config for sheet linear
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 227:Saving config file
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 229:Saved the config file
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 746:Sheets selected: []
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 755:Footprints to place: ['H1']
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.place_footprints 396:Starting placing with linear layout
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 800:Placing complete
+12-20 10:16:56 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 801:Sorted_footprints: ['H1']

@@ -52,15 +52,15 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.3,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -564,17 +564,31 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "BUS_SERIE",
+        "pcb_color": "rgb(0, 194, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.3
+      },
+      {
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "GND",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "pcb_color": "rgb(0, 0, 194)",
+        "priority": 3,
         "schematic_color": "rgb(0, 0, 0)",
         "track_width": 0.4,
         "tuning_profile": "",
@@ -586,20 +600,49 @@
         "bus_width": 12,
         "clearance": 0.25,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "pcb_color": "rgb(255, 0, 0)",
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 12
+      },
+      {
+        "clearance": 0.25,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.1,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.3,
+        "name": "RF_50R",
+        "pcb_color": "rgb(255, 0, 255)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.4,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SPI_RF",
+        "pcb_color": "rgb(255, 153, 0)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
       }
     ],
     "meta": {
@@ -614,7 +657,47 @@
       },
       {
         "netclass": "GND",
-        "pattern": "*GND*"
+        "pattern": "*GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*VBUS"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*RF_ANT"
+      },
+      {
+        "netclass": "SPI_RF",
+        "pattern": "*SPI_*"
+      },
+      {
+        "netclass": "SPI_RF",
+        "pattern": "*RF_NSS"
+      },
+      {
+        "netclass": "BUS_SERIE",
+        "pattern": "*UART*"
+      },
+      {
+        "netclass": "BUS_SERIE",
+        "pattern": "*SWIM"
+      },
+      {
+        "netclass": "BUS_SERIE",
+        "pattern": "*NRST"
+      },
+      {
+        "netclass": "BUS_SERIE",
+        "pattern": "*I2C*"
+      },
+      {
+        "netclass": "SPI_RF",
+        "pattern": "*RF_DIO0"
+      },
+      {
+        "netclass": "SPI_RF",
+        "pattern": "*SPI_SCK"
       }
     ]
   },
@@ -753,7 +836,7 @@
         "uuid": "0650c7a8-acba-429c-9f8e-eec0baf0bc1c"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-17,C1-3,FB1,J1-3,R1,SW1,U1",
+    "used_designators": "#FLG1-4,#PWR1-37,BOX1,C1-14,D1-2,F1,FB1,H1-4,J1-5,JP1,Q1,R1-6,SW1-2,TP1,U1-3",
     "variants": []
   },
   "sheets": [
@@ -776,6 +859,26 @@
     [
       "a646769c-f112-4476-bc38-c834f42cdda3",
       "Controlleur"
+    ],
+    [
+      "62c05473-cd4a-4ff8-9b7f-8771dd1584a2",
+      "RFM96"
+    ],
+    [
+      "b4744901-a588-4d77-94fc-6791ba657d45",
+      "AO3401A"
+    ],
+    [
+      "04520935-e4f5-4cee-bb68-c2ab0e2f1439",
+      "AP2112K-3.3"
+    ],
+    [
+      "77a7fbb5-c410-47cf-b00d-a599fc96fdf4",
+      "Power Sequencing"
+    ],
+    [
+      "2a8341b8-02c7-41fc-9fa2-3793e3f234ab",
+      "Bilan D'energie"
     ]
   ],
   "text_variables": {

@@ -152,14 +152,14 @@
 		)
 		(uuid "ba752c2c-544f-4bcf-823e-3f11b6af16e6")
 	)
-	(text_box "XX"
+	(text_box "SofMba"
 		(exclude_from_sim no)
 		(at 62 49 0)
 		(size 18 9)
 		(margins 0.5 0.5 0.5 0.5)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -453,14 +453,14 @@
 		)
 		(uuid "3e823ce5-646b-4fa6-965c-602f81965a94")
 	)
-	(text_box "JJ.MM.AAAA"
+	(text_box "19/12/2026"
 		(exclude_from_sim no)
 		(at 36 49 0)
 		(size 26 9)
 		(margins 0.5 0.5 0.5 0.5)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
