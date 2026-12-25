@@ -121,7 +121,9 @@
     "files": []
   },
   "schematic": {
-    "hierarchy_collapsed": [],
+    "hierarchy_collapsed": [
+      "/0f752161-ef4f-49bd-a14d-7d2280d81aba/"
+    ],
     "selection_filter": {
       "graphics": true,
       "images": true,
